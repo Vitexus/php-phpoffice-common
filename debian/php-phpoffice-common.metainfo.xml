@@ -1,0 +1,14 @@
+<component type="generic">
+  <id>cz.vitexsoftware.php-phpoffice-common</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>LGPL-3.0-only</project_license>
+  <name>PHPOffice Common</name>
+  <summary>Shared components for the PHPOffice libraries</summary>
+  <description>
+    <p>Common components shared by the PHPOffice libraries: XML reader and writer helpers, OLE compound document support, and text and drawing helpers.</p>
+  </description>
+  <developer id="cz.vitexsoftware">
+    <name>Vitex Software</name>
+  </developer>
+  <icon type="stock">package-x-generic</icon>
+</component>

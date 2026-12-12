@@ -1,0 +1,17 @@
+Source: php-phpoffice-common
+Section: php
+Priority: optional
+Maintainer: Vítězslav Dvořák <vitezslav.dvorak@spojenet.cz>
+Build-Depends: debhelper-compat (= 13), pkg-php-tools, jq, appstream
+Standards-Version: 4.6.2
+Homepage: http://phpoffice.github.io
+Vcs-Git: https://github.com/Vitexus/php-phpoffice-common.git
+Vcs-Browser: https://github.com/Vitexus/php-phpoffice-common
+
+Package: php-phpoffice-common
+Architecture: all
+Depends: ${misc:Depends}, composer, php-mbstring, php-xml, php-zip
+Description: PHPOffice Common
+ Common components shared by the PHPOffice libraries: XML reader and
+ writer helpers, OLE compound document support, and text and drawing
+ helpers.

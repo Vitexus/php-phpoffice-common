@@ -5,3 +5,10 @@
 ## Dependencies
 /composer.lock
 /vendor/
+## Debian build output
+/debian/.debhelper/
+/debian/php-phpoffice-common/
+/debian/files
+/debian/debhelper-build-stamp
+/debian/*.substvars
+/debian/*.debhelper.log
