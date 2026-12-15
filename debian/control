@@ -10,7 +10,7 @@ Vcs-Browser: https://github.com/Vitexus/php-phpoffice-common
 
 Package: php-phpoffice-common
 Architecture: all
-Depends: ${misc:Depends}, composer, php-mbstring, php-xml, php-zip
+Depends: ${misc:Depends}, php-pclzip-pclzip, php-mbstring, php-xml, php-zip
 Description: PHPOffice Common
  Common components shared by the PHPOffice libraries: XML reader and
  writer helpers, OLE compound document support, and text and drawing

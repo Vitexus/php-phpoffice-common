@@ -2,7 +2,8 @@
 
 declare(strict_types=1);
 
-require_once '/usr/share/php/Composer/InstalledVersions.php';
+// PclZip (from php-pclzip-pclzip), used by the optional PclZipAdapter
+require_once '/usr/share/php/PclZip/autoload.php';
 
 spl_autoload_register(function (string $class): void {
     $prefix = 'PhpOffice\\Common\\';
@@ -15,21 +16,3 @@ spl_autoload_register(function (string $class): void {
         require $file;
     }
 });
-
-(function (): void {
-    $versions = [];
-    foreach (\Composer\InstalledVersions::getAllRawData() as $d) {
-        $versions = array_merge($versions, $d['versions'] ?? []);
-    }
-    $name    = 'unknown';
-    $version = '0.0.0';
-    $versions[$name] = ['pretty_version' => $version, 'version' => $version,
-        'reference' => null, 'type' => 'library', 'install_path' => __DIR__,
-        'aliases' => [], 'dev_requirement' => false];
-    \Composer\InstalledVersions::reload([
-        'root' => ['name' => $name, 'pretty_version' => $version, 'version' => $version,
-            'reference' => null, 'type' => 'library', 'install_path' => __DIR__,
-            'aliases' => [], 'dev' => false],
-        'versions' => $versions,
-    ]);
-})();
