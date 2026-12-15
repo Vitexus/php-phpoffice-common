@@ -7,6 +7,7 @@
   <description>
     <p>Common components shared by the PHPOffice libraries: XML reader and writer helpers, OLE compound document support, and text and drawing helpers.</p>
   </description>
+  <url type="homepage">http://phpoffice.github.io</url>
   <developer id="cz.vitexsoftware">
     <name>Vitex Software</name>
   </developer>
